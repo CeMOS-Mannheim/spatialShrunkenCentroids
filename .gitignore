@@ -1,0 +1,29 @@
+# R results and data
+*.nrrd
+*.csv
+test_input/
+test_labels.nrrd
+test_results.nrrd
+docker_test_results.nrrd
+importance.csv
+results.nrrd
+probabilities_cluster_1.nrrd
+probabilities_cluster_2.nrrd
+
+
+
+
+# R-specific
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Rapp.history
+.RDataTmp
+
+# Docker
+.dockerignore
+
+# OS specific
+Thumbs.db
+.DS_Store
